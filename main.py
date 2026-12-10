@@ -409,6 +409,6 @@ for db in dbs:
     df_results = pd.DataFrame(results)
     print(df_results.to_string(index=False))
 
-    output_file = f"./tests/results_{db}.csv"
+    output_file = f"./tests/results1_{db}.csv"
     df_results.to_csv(output_file, index=False)
     print(f"Zapisano wyniki do: {output_file}")
